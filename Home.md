@@ -1,2 +1,1 @@
-#Slim 3 Authentication
-##The wiki.
+# # # # Slim 3 Authentication
