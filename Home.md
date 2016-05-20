@@ -1,1 +1,1 @@
-# # # # Slim 3 Authentication
+# Slim 3 Authentication
