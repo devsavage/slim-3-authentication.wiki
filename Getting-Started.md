@@ -1,6 +1,6 @@
 # Installation
 Installing this project is very easy.  
-You will need a few things to begin: **A Web server with URL rewriting,** **PHP 5.5 or newer** and **[Composer](https://getcomposer.org/)**.  
+You will need a few things to begin: **A web server with URL rewriting,** **PHP 5.5 or newer** and **[Composer](https://getcomposer.org/)**.  
 
 First, you would want to clone the project:
 ```
