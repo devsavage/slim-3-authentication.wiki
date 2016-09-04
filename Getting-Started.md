@@ -10,5 +10,4 @@ Then install the dependencies:
 ```bash
 $ cd your-project-name && composer install
 ```
-Finally,  
-Rename .env-example to .env
+Finally, Rename **_.env-example_** to **_.env_** and edit it to suit your project.
