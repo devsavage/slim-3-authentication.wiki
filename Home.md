@@ -1,1 +1,0 @@
-# Slim 3 Authentication Wiki
