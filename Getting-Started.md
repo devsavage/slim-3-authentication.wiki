@@ -14,4 +14,4 @@ Install the node dependencies using yarn or npm:
 ```bash
 $ yarn install
 ```
-Finally, Rename **_.env-example_** to **_.env_** and edit it to suit your project.
+Finally, rename **_.env-example_** to **_.env_** and edit it to suit your project.
