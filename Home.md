@@ -6,6 +6,7 @@ The layout of the project seems relatively clean, to me at least!
 Some notable features include:
 
 * Login & Registration system
+* "Remember me" system (In Progress)
 * Account Activation via e-mail or reCAPTCHA (can also be disabled)
 * E-Mail notifications when a user has changed their password
 * Console commands to generate new controllers and/or middleware
