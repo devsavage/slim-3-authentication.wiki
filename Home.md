@@ -15,4 +15,4 @@ I will be adding pages to this wiki to explain how to do different actions, such
 
 If you have any questions at all, hit me up on Twitter [@savageboy74](https://twitter.com/savageboy74)
 
-Check out the [Getting Started](https://github.com/devsavage/slim-3-authentication/wiki/Getting-Started).  
+Check out the [Getting Started](https://github.com/devsavage/slim-3-authentication/wiki/Getting-Started) page.  
