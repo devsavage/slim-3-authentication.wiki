@@ -1,7 +1,6 @@
 # Slim 3 Authentication v2 Wiki
 
 This project is built on the [Slim 3](https://www.slimframework.com/) framework and features an authenticaton system.  
-The layout of the project seems relatively clean, to me at least!
 
 Some notable features include:
 
