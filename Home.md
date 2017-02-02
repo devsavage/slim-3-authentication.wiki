@@ -7,7 +7,8 @@ Some notable features include:
 * Login & Registration system
  - Includes account activation via e-mail or reCAPTCHA (can also be disabled)
  - Ability to remember sessions upon logging in
- - Send password changed and reset e-mails
+ - Ability to reset password if a user forgets it
+ - Ability to send e-mails
 * Console commands to generate new controllers and/or middleware
 
 I will be adding pages to this wiki to explain how to do different actions, such as, [Adding a new controller](https://github.com/devsavage/slim-3-authentication/wiki/Adding-a-new-controller).  
