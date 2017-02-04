@@ -1,0 +1,1 @@
+The roles system is in it's beta stages. I may add more features or tweak the way it works later on.
