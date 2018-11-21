@@ -2,7 +2,7 @@ You will need the following to get started:
 
 * A web server with URL rewriting
  - PHP 5.5 or newer
- - HTTPS will be required in production environments! Check out [HTTPS Is Easy](https://httpsiseasy.com/) for help setting this up!  
+ - A SLL certificate will be required in production environments! Check out [HTTPS Is Easy](https://httpsiseasy.com/) for help setting this up!  
 * [Composer](https://getcomposer.org/)
 * [Yarn](https://yarnpkg.com/) or [npm](https://www.npmjs.com/)
 
